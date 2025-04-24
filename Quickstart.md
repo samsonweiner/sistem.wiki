@@ -1,1 +1,0 @@
-Information on quick start here.
